@@ -33,17 +33,22 @@ searchClose.addEventListener("click", () => {
 searchPanel.addEventListener("submit", (event) => {
   event.preventDefault();
   const query = searchInput.value.trim().toLowerCase();
-  const categories = ["men", "women", "girls", "boys", "kids"];
-  const match = categories.find((category) => query.includes(category));
+  const categoryPages = {
+    men: "men.html",
+    women: "index.html#sellers",
+    girls: "girls.html",
+    boys: "boys.html",
+    kids: "kids.html",
+  };
+  const match = Object.keys(categoryPages).find((category) => query.includes(category));
 
   if (match) {
     setSearchOpen(false);
-    const target = document.getElementById(match);
-    if (target) {
-      target.scrollIntoView({ behavior: "smooth", block: "start" });
-    } else {
-      window.location.href = "index.html#" + match;
+    if (match === "women" && document.getElementById("sellers")) {
+      document.getElementById("sellers").scrollIntoView({ behavior: "smooth", block: "start" });
+      return;
     }
+    window.location.href = categoryPages[match];
   }
 });
 
@@ -85,6 +90,7 @@ const sellersNext = document.querySelector("[data-sellers-next]");
 
 if (sellers && sellersNext) {
 let sellerDrag = null;
+const SELLER_DRAG_THRESHOLD = 8;
 
 sellers.addEventListener("pointerdown", (event) => {
   if (event.button !== 0 || event.target.closest("button")) return;
@@ -95,16 +101,20 @@ sellers.addEventListener("pointerdown", (event) => {
     startScroll: sellers.scrollLeft,
     moved: false,
   };
-  sellers.setPointerCapture(event.pointerId);
 });
 
 sellers.addEventListener("pointermove", (event) => {
   if (!sellerDrag || event.pointerId !== sellerDrag.pointerId) return;
 
   const distance = event.clientX - sellerDrag.startX;
-  if (Math.abs(distance) > 3) {
+  if (!sellerDrag.moved && Math.abs(distance) < SELLER_DRAG_THRESHOLD) return;
+
+  if (!sellerDrag.moved) {
     sellerDrag.moved = true;
     sellers.classList.add("is-dragging");
+    try {
+      sellers.setPointerCapture(event.pointerId);
+    } catch (_) {}
   }
 
   sellers.scrollLeft = sellerDrag.startScroll - distance;

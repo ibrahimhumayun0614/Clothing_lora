@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <p class="promo">Free shipping over INR700.00. Duties &amp; Taxes included</p>
+    <p class="promo">INR 675.00 + free shipping. Duties &amp; Taxes included</p>
 
     <header class="header" data-header>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
@@ -25,18 +25,18 @@
       </button>
 
       <nav class="nav nav-left" id="site-nav" aria-label="Categories" data-nav>
-        <a href="#men">Men</a>
-        <a href="#women">Women</a>
-        <a href="#girls">Girls</a>
-        <a class="nav-right-link" href="#boys">Boys</a>
-        <a class="nav-right-link" href="#kids">Kids</a>
+        <a href="men.html">Men</a>
+        <a href="#sellers">Women</a>
+        <a href="girls.html">Girls</a>
+        <a class="nav-right-link" href="boys.html">Boys</a>
+        <a class="nav-right-link" href="kids.html">Kids</a>
       </nav>
 
       <a class="logo" href="#top"><img src="images/l.png" alt="Loxo Fashion" width="72" height="72" /></a>
 
       <div class="nav nav-right">
-        <a href="#boys">Boys</a>
-        <a href="#kids">Kids</a>
+        <a href="boys.html">Boys</a>
+        <a href="kids.html">Kids</a>
         <button class="search-toggle" type="button" aria-expanded="false" aria-controls="search-panel" data-search-toggle>
           <span class="visually-hidden">Search</span>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
@@ -59,49 +59,88 @@
           <p class="eyebrow">New season</p>
           <h1>Clothes for the whole family</h1>
           <p class="hero-text">Shop men, women, girls, boys, and kids.</p>
-          <a class="cta" href="#men">Shop now</a>
+          <a class="cta" href="#sellers">Shop now</a>
         </div>
       </section>
 
       <section class="catalog" aria-label="Categories">
         <h2 class="visually-hidden">Shop by category</h2>
-        <article id="men">
+        <a class="catalog-card" id="men" href="men.html">
           <img class="catalog-photo" src="images/cat-men.jpg" alt="Man in a white shirt" style="object-position: center 30%" loading="lazy" />
           <h3>Men</h3><p>Shirts, denim, and everyday layers.</p>
-        </article>
-        <article id="women">
+        </a>
+        <a class="catalog-card" id="women" href="#sellers">
           <img class="catalog-photo" src="images/cat-women.jpg" alt="Woman in a printed kurti" style="object-position: center 30%" loading="lazy" />
           <h3>Women</h3><p>Dresses, knits, and new-season tailoring.</p>
-        </article>
-        <article id="girls">
+        </a>
+        <a class="catalog-card" id="girls" href="girls.html">
           <img class="catalog-photo" src="images/cat-girls.jpg" alt="Girl in a starry blue dress" style="object-position: center 30%" loading="lazy" />
           <h3>Girls</h3><p>Soft cotton pieces for school and weekends.</p>
-        </article>
-        <article id="boys">
+        </a>
+        <a class="catalog-card" id="boys" href="boys.html">
           <img class="catalog-photo" src="images/cat-boys.jpg" alt="Boy in a striped tee and denim shorts" style="object-position: center 35%" loading="lazy" />
           <h3>Boys</h3><p>Tees, trousers, and easy outerwear.</p>
-        </article>
-        <article id="kids">
+        </a>
+        <a class="catalog-card" id="kids" href="kids.html">
           <img class="catalog-photo" src="images/cat-kids.jpg" alt="Two kids playing at the beach" style="object-position: center 30%" loading="lazy" />
           <h3>Kids</h3><p>Small sizes, same cuts, ready to wear.</p>
-        </article>
+        </a>
       </section>
 
       <section class="sellers" id="sellers" aria-labelledby="sellers-title">
         <h2 id="sellers-title">Our best sellers</h2>
         <div class="sellers-row" data-sellers>
           <article class="product">
+            <div class="product-photo" style="background-image: url('images/Vatican_Foil_1.jpg')">
+              <a class="product-open" href="product.html?item=vatican-foil-aline-kurti"><span class="visually-hidden">Vatican Foil Kurti</span></a>
+              <button class="wish" type="button" aria-label="Save Vatican Foil Kurti" aria-pressed="false">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 19.2S6 15.5 6 11.1C6 8.7 7.8 7 9.7 7c1.15 0 2.05.55 2.3 1.45C12.25 7.55 13.15 7 14.3 7 16.2 7 18 8.7 18 11.1c0 4.4-6 8.1-6 8.1z" stroke-linejoin="round" /></svg>
+              </button>
+            </div>
+            <div class="swatch-row">
+              <div class="swatches" aria-hidden="true"><i style="background:#911139"></i><i style="background:#c9a227"></i></div>
+              <p class="product-price">INR 675.00</p>
+            </div>
+            <div class="product-meta"><p><a href="product.html?item=vatican-foil-aline-kurti">Vatican Foil Kurti</a></p><a class="order-now" href="product.html?item=vatican-foil-aline-kurti">Order now</a></div>
+          </article>
+          <article class="product">
+            <div class="product-photo" style="background-image: url('images/Mull Chanderi_1.jpg')">
+              <a class="product-open" href="product.html?item=mull-chanderi-maxi"><span class="visually-hidden">Mull Chanderi Maxi</span></a>
+              <button class="wish" type="button" aria-label="Save Mull Chanderi Maxi" aria-pressed="false">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 19.2S6 15.5 6 11.1C6 8.7 7.8 7 9.7 7c1.15 0 2.05.55 2.3 1.45C12.25 7.55 13.15 7 14.3 7 16.2 7 18 8.7 18 11.1c0 4.4-6 8.1-6 8.1z" stroke-linejoin="round" /></svg>
+              </button>
+            </div>
+            <div class="swatch-row">
+              <div class="swatches" aria-hidden="true"><i style="background:#4db8c0"></i><i style="background:#e0919c"></i><i style="background:#b19cd9"></i><i style="background:#a8c84a"></i></div>
+              <p class="product-price">INR 675.00</p>
+            </div>
+            <div class="product-meta"><p><a href="product.html?item=mull-chanderi-maxi">Mull Chanderi Maxi</a></p><a class="order-now" href="product.html?item=mull-chanderi-maxi">Order now</a></div>
+          </article>
+          <article class="product">
+            <div class="product-photo" style="background-image: url('images/Hakooba_1.jpg')">
+              <a class="product-open" href="product.html?item=hakooba-floral-maxi"><span class="visually-hidden">Hakooba Maxi</span></a>
+              <button class="wish" type="button" aria-label="Save Hakooba Maxi" aria-pressed="false">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 19.2S6 15.5 6 11.1C6 8.7 7.8 7 9.7 7c1.15 0 2.05.55 2.3 1.45C12.25 7.55 13.15 7 14.3 7 16.2 7 18 8.7 18 11.1c0 4.4-6 8.1-6 8.1z" stroke-linejoin="round" /></svg>
+              </button>
+            </div>
+            <div class="swatch-row">
+              <div class="swatches" aria-hidden="true"><i style="background:#4db6c4"></i><i style="background:#e0919c"></i><i style="background:#2f7a6f"></i></div>
+              <p class="product-price">INR 675.00</p>
+            </div>
+            <div class="product-meta"><p><a href="product.html?item=hakooba-floral-maxi">Hakooba Maxi</a></p><a class="order-now" href="product.html?item=hakooba-floral-maxi">Order now</a></div>
+          </article>
+          <article class="product">
             <div class="product-photo" style="background-image: url('images/Raw_silk_kurti.webp')">
-              <a class="product-open" href="product.html?item=mission-ridge-straight-chino"><span class="visually-hidden">Raw Slik Kurti</span></a>
-              <button class="wish" type="button" aria-label="Save Raw Slik Kurti" aria-pressed="false">
+              <a class="product-open" href="product.html?item=mission-ridge-straight-chino"><span class="visually-hidden">Raw Silk Kurti</span></a>
+              <button class="wish" type="button" aria-label="Save Raw Silk Kurti" aria-pressed="false">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 19.2S6 15.5 6 11.1C6 8.7 7.8 7 9.7 7c1.15 0 2.05.55 2.3 1.45C12.25 7.55 13.15 7 14.3 7 16.2 7 18 8.7 18 11.1c0 4.4-6 8.1-6 8.1z" stroke-linejoin="round" /></svg>
               </button>
             </div>
             <div class="swatch-row">
               <div class="swatches" aria-hidden="true"><i style="background:#6e6a64"></i><i style="background:#c4a574"></i><i style="background:#8a5a3a"></i><i style="background:#1c1c1c"></i><span>+2</span></div>
-              <p class="product-price">INR 550.00</p>
+              <p class="product-price">INR 675.00</p>
             </div>
-            <div class="product-meta"><p><a href="product.html?item=mission-ridge-straight-chino">Raw Slik Kurti</a></p><a class="order-now" href="product.html?item=mission-ridge-straight-chino">Order now</a></div>
+            <div class="product-meta"><p><a href="product.html?item=mission-ridge-straight-chino">Raw Silk Kurti</a></p><a class="order-now" href="product.html?item=mission-ridge-straight-chino">Order now</a></div>
           </article>
           <article class="product">
             <div class="product-photo" style="background-image: url('images/Cotton_Maxi.webp')">
@@ -112,22 +151,22 @@
             </div>
             <div class="swatch-row">
               <div class="swatches" aria-hidden="true"><i style="background:#1f3d34"></i><i style="background:#24324a"></i><i style="background:#1c1c1c"></i><i style="background:#8d8d8d"></i></div>
-              <p class="product-price">INR 765.00</p>
+              <p class="product-price">INR 675.00</p>
             </div>
             <div class="product-meta"><p><a href="product.html?item=mens-alpineglo-sweater">Cotton Maxi</a></p><a class="order-now" href="product.html?item=mens-alpineglo-sweater">Order now</a></div>
           </article>
           <article class="product">
             <div class="product-photo" style="background-image: url('images/Raw_silk_kurti_03.webp')">
-              <a class="product-open" href="product.html?item=coaster-cord-lean-pant"><span class="visually-hidden">Raw Slik Kurti</span></a>
-              <button class="wish" type="button" aria-label="Save Raw Slik Kurti" aria-pressed="false">
+              <a class="product-open" href="product.html?item=coaster-cord-lean-pant"><span class="visually-hidden">Raw Silk Kurti</span></a>
+              <button class="wish" type="button" aria-label="Save Raw Silk Kurti" aria-pressed="false">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 19.2S6 15.5 6 11.1C6 8.7 7.8 7 9.7 7c1.15 0 2.05.55 2.3 1.45C12.25 7.55 13.15 7 14.3 7 16.2 7 18 8.7 18 11.1c0 4.4-6 8.1-6 8.1z" stroke-linejoin="round" /></svg>
               </button>
             </div>
             <div class="swatch-row">
               <div class="swatches" aria-hidden="true"><i style="background:#2a2a2a"></i><i style="background:#6b4a32"></i><i style="background:#c2a27a"></i><i style="background:#d7b39a"></i></div>
-              <p class="product-price">INR 575.00</p>
+              <p class="product-price">INR 675.00</p>
             </div>
-            <div class="product-meta"><p><a href="product.html?item=coaster-cord-lean-pant">Raw Slik Kurti</a></p><a class="order-now" href="product.html?item=coaster-cord-lean-pant">Order now</a></div>
+            <div class="product-meta"><p><a href="product.html?item=coaster-cord-lean-pant">Raw Silk Kurti</a></p><a class="order-now" href="product.html?item=coaster-cord-lean-pant">Order now</a></div>
           </article>
           <article class="product">
             <div class="product-photo" style="background-image: url('images/Cotton_Maxi_02.webp')">
@@ -138,22 +177,22 @@
             </div>
             <div class="swatch-row">
               <div class="swatches" aria-hidden="true"><i style="background:#2c3a4a"></i><i style="background:#6d5344"></i><i style="background:#9a9a9a"></i><span>+10</span></div>
-              <p class="product-price">INR 430.00</p>
+              <p class="product-price">INR 675.00</p>
             </div>
             <div class="product-meta"><p><a href="product.html?item=airsmyth-shirt">Cotton Maxi</a></p><a class="order-now" href="product.html?item=airsmyth-shirt">Order now</a></div>
           </article>
           <article class="product">
             <div class="product-photo" style="background-image: url('images/Raw_silk_kurti.webp')">
-              <a class="product-open" href="product.html?item=harbor-wool-overshirt"><span class="visually-hidden">Raw Slik Kurti</span></a>
-              <button class="wish" type="button" aria-label="Save Raw Slik Kurti" aria-pressed="false">
+              <a class="product-open" href="product.html?item=harbor-wool-overshirt"><span class="visually-hidden">Raw Silk Kurti</span></a>
+              <button class="wish" type="button" aria-label="Save Raw Silk Kurti" aria-pressed="false">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 19.2S6 15.5 6 11.1C6 8.7 7.8 7 9.7 7c1.15 0 2.05.55 2.3 1.45C12.25 7.55 13.15 7 14.3 7 16.2 7 18 8.7 18 11.1c0 4.4-6 8.1-6 8.1z" stroke-linejoin="round" /></svg>
               </button>
             </div>
             <div class="swatch-row">
               <div class="swatches" aria-hidden="true"><i style="background:#4a4038"></i><i style="background:#8c7355"></i><i style="background:#1c1c1c"></i><span>+3</span></div>
-              <p class="product-price">INR 690.00</p>
+              <p class="product-price">INR 675.00</p>
             </div>
-            <div class="product-meta"><p><a href="product.html?item=harbor-wool-overshirt">Raw Slik Kurti</a></p><a class="order-now" href="product.html?item=harbor-wool-overshirt">Order now</a></div>
+            <div class="product-meta"><p><a href="product.html?item=harbor-wool-overshirt">Raw Silk Kurti</a></p><a class="order-now" href="product.html?item=harbor-wool-overshirt">Order now</a></div>
           </article>
           <article class="product">
             <div class="product-photo" style="background-image: url('images/cotton_maxi_03.webp')">
@@ -164,22 +203,22 @@
             </div>
             <div class="swatch-row">
               <div class="swatches" aria-hidden="true"><i style="background:#3d4f66"></i><i style="background:#1c2833"></i><i style="background:#6e7f91"></i></div>
-              <p class="product-price">INR 820.00</p>
+              <p class="product-price">INR 675.00</p>
             </div>
             <div class="product-meta"><p><a href="product.html?item=ridgeline-denim-jacket">Cotton Maxi</a></p><a class="order-now" href="product.html?item=ridgeline-denim-jacket">Order now</a></div>
           </article>
           <article class="product">
             <div class="product-photo" style="background-image: url('images/Raw_silk_kurti_03.webp')">
-              <a class="product-open" href="product.html?item=fieldday-cotton-tee"><span class="visually-hidden">Raw Slik Kurti</span></a>
-              <button class="wish" type="button" aria-label="Save Raw Slik Kurti" aria-pressed="false">
+              <a class="product-open" href="product.html?item=fieldday-cotton-tee"><span class="visually-hidden">Raw Silk Kurti</span></a>
+              <button class="wish" type="button" aria-label="Save Raw Silk Kurti" aria-pressed="false">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 19.2S6 15.5 6 11.1C6 8.7 7.8 7 9.7 7c1.15 0 2.05.55 2.3 1.45C12.25 7.55 13.15 7 14.3 7 16.2 7 18 8.7 18 11.1c0 4.4-6 8.1-6 8.1z" stroke-linejoin="round" /></svg>
               </button>
             </div>
             <div class="swatch-row">
               <div class="swatches" aria-hidden="true"><i style="background:#efe8dc"></i><i style="background:#1c1c1c"></i><i style="background:#6b4a32"></i><i style="background:#2f4a3c"></i></div>
-              <p class="product-price">INR 320.00</p>
+              <p class="product-price">INR 675.00</p>
             </div>
-            <div class="product-meta"><p><a href="product.html?item=fieldday-cotton-tee">Raw Slik Kurti</a></p><a class="order-now" href="product.html?item=fieldday-cotton-tee">Order now</a></div>
+            <div class="product-meta"><p><a href="product.html?item=fieldday-cotton-tee">Raw Silk Kurti</a></p><a class="order-now" href="product.html?item=fieldday-cotton-tee">Order now</a></div>
           </article>
           <article class="product">
             <div class="product-photo" style="background-image: url('images/cotton_Maxi_05.webp')">
@@ -190,7 +229,7 @@
             </div>
             <div class="swatch-row">
               <div class="swatches" aria-hidden="true"><i style="background:#5c6b4a"></i><i style="background:#c4b49a"></i><i style="background:#2a2a2a"></i><span>+4</span></div>
-              <p class="product-price">INR 910.00</p>
+              <p class="product-price">INR 675.00</p>
             </div>
             <div class="product-meta"><p><a href="product.html?item=northline-chore-coat">Cotton Maxi</a></p><a class="order-now" href="product.html?item=northline-chore-coat">Order now</a></div>
           </article>
@@ -205,7 +244,7 @@
           <div class="banner-copy">
             <h2>Sized for the Whole House</h2>
             <p>Girls, boys, and kids. The same cuts in soft cotton, ready for school days and Sundays.</p>
-            <a class="cta" href="#kids">Shop now</a>
+            <a class="cta" href="kids.html">Shop now</a>
           </div>
         </div>
       </section>
@@ -241,11 +280,11 @@
         <nav class="footer-column" aria-labelledby="footer-shop-title">
           <p class="footer-column-title" id="footer-shop-title">Shop</p>
           <div class="footer-links footer-links-shop">
-            <a href="#men">Men</a>
-            <a href="#women">Women</a>
-            <a href="#girls">Girls</a>
-            <a href="#boys">Boys</a>
-            <a href="#kids">Kids</a>
+            <a href="men.html">Men</a>
+            <a href="#sellers">Women</a>
+            <a href="girls.html">Girls</a>
+            <a href="boys.html">Boys</a>
+            <a href="kids.html">Kids</a>
           </div>
         </nav>
 

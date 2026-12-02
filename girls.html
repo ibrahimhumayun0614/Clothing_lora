@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Girls — Loxo Fashion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <p class="promo">INR 675.00 + free shipping. Duties &amp; Taxes included</p>
+
+    <header class="header" data-header>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
+        <span class="visually-hidden">Menu</span>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <nav class="nav nav-left" id="site-nav" aria-label="Categories" data-nav>
+        <a href="men.html">Men</a>
+        <a href="index.html#sellers">Women</a>
+        <a href="girls.html">Girls</a>
+        <a class="nav-right-link" href="boys.html">Boys</a>
+        <a class="nav-right-link" href="kids.html">Kids</a>
+      </nav>
+
+      <a class="logo" href="index.html"><img src="images/l.png" alt="Loxo Fashion" width="72" height="72" /></a>
+
+      <div class="nav nav-right">
+        <a href="boys.html">Boys</a>
+        <a href="kids.html">Kids</a>
+        <button class="search-toggle" type="button" aria-expanded="false" aria-controls="search-panel" data-search-toggle>
+          <span class="visually-hidden">Search</span>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="6.25" />
+            <path d="M16.1 16.2 20.2 20.3" />
+          </svg>
+        </button>
+      </div>
+
+      <form class="search-panel" id="search-panel" role="search" hidden data-search-panel>
+        <label class="visually-hidden" for="search-input">Search Loxo Fashion</label>
+        <input id="search-input" type="search" name="q" placeholder="Search men, women, girls, boys, kids" data-search-input />
+        <button class="search-close" type="button" data-search-close>Close</button>
+      </form>
+    </header>
+
+    <main class="category-page" aria-labelledby="category-title">
+      <h1 id="category-title" class="visually-hidden">Girls</h1>
+      <p class="coming-soon">This category will be updated soon.</p>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-columns">
+        <div class="footer-about">
+          <p class="footer-about-text">
+            Loxo Fashion offers clothes for the whole family. Quiet florals, easy denim, raw silk kurtis, and cotton
+            maxis—quality comfort for men, women, girls, boys, and kids.
+          </p>
+          <ul class="footer-contact">
+            <li>
+              <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+              <span>10/7-4, Mudaliar Street, Mukkani 628151, Thoothukudi DT</span>
+            </li>
+            <li>
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              <a href="https://wa.me/919344624318" target="_blank" rel="noopener noreferrer">+91&nbsp;93446&nbsp;24318</a>
+            </li>
+            <li>
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              <a href="tel:+919344624318">+91&nbsp;93446&nbsp;24318</a>
+            </li>
+            <li>
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              <a href="https://www.instagram.com/loxo_fashion" target="_blank" rel="noopener noreferrer">@loxo_fashion</a>
+            </li>
+          </ul>
+        </div>
+
+        <nav class="footer-column" aria-labelledby="footer-shop-title">
+          <p class="footer-column-title" id="footer-shop-title">Shop</p>
+          <div class="footer-links footer-links-shop">
+            <a href="men.html">Men</a>
+            <a href="index.html#sellers">Women</a>
+            <a href="girls.html">Girls</a>
+            <a href="boys.html">Boys</a>
+            <a href="kids.html">Kids</a>
+          </div>
+        </nav>
+
+        <nav class="footer-column" aria-labelledby="footer-policy-title">
+          <p class="footer-column-title" id="footer-policy-title">Policy</p>
+          <div class="footer-links">
+            <a href="contact.html">Contact us</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="terms.html">Terms and Conditions</a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer-base">
+        <p>© 2026 Loxo Fashion. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="main.js"></script>
+  </body>
+</html>

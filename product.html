@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <p class="promo">Free shipping over INR700.00. Duties &amp; Taxes included</p>
+    <p class="promo">INR 675.00 + free shipping. Duties &amp; Taxes included</p>
 
     <header class="header" data-header>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-menu-toggle>
@@ -25,18 +25,18 @@
       </button>
 
       <nav class="nav nav-left" id="site-nav" aria-label="Categories" data-nav>
-        <a href="index.html#men">Men</a>
-        <a href="index.html#women">Women</a>
-        <a href="index.html#girls">Girls</a>
-        <a class="nav-right-link" href="index.html#boys">Boys</a>
-        <a class="nav-right-link" href="index.html#kids">Kids</a>
+        <a href="men.html">Men</a>
+        <a href="index.html#sellers">Women</a>
+        <a href="girls.html">Girls</a>
+        <a class="nav-right-link" href="boys.html">Boys</a>
+        <a class="nav-right-link" href="kids.html">Kids</a>
       </nav>
 
       <a class="logo" href="index.html"><img src="images/l.png" alt="Loxo Fashion" width="72" height="72" /></a>
 
       <div class="nav nav-right">
-        <a href="index.html#boys">Boys</a>
-        <a href="index.html#kids">Kids</a>
+        <a href="boys.html">Boys</a>
+        <a href="kids.html">Kids</a>
         <button class="search-toggle" type="button" aria-expanded="false" aria-controls="search-panel" data-search-toggle>
           <span class="visually-hidden">Search</span>
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
@@ -54,7 +54,15 @@
     </header>
 
     <main class="product-single">
-      <div class="product-gallery" data-gallery></div>
+      <div class="product-gallery-wrap">
+        <button class="gallery-arrow gallery-arrow-prev" type="button" data-gallery-prev aria-label="Previous product photo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </button>
+        <div class="product-gallery" data-gallery></div>
+        <button class="gallery-arrow gallery-arrow-next" type="button" data-gallery-next aria-label="Next product photo">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" /></svg>
+        </button>
+      </div>
       <div class="product-buy" data-buy></div>
     </main>
 
@@ -106,11 +114,11 @@
         <nav class="footer-column" aria-labelledby="footer-shop-title">
           <p class="footer-column-title" id="footer-shop-title">Shop</p>
           <div class="footer-links footer-links-shop">
-            <a href="index.html#men">Men</a>
-            <a href="index.html#women">Women</a>
-            <a href="index.html#girls">Girls</a>
-            <a href="index.html#boys">Boys</a>
-            <a href="index.html#kids">Kids</a>
+            <a href="men.html">Men</a>
+            <a href="index.html#sellers">Women</a>
+            <a href="girls.html">Girls</a>
+            <a href="boys.html">Boys</a>
+            <a href="kids.html">Kids</a>
           </div>
         </nav>
 
